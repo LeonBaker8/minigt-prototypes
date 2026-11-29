@@ -1,13 +1,13 @@
 window.MINI_GT_CATALOG_META = {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-29",
   "counts": {
-    "active": 272,
+    "active": 271,
     "cancelled": 47,
     "potential": 63,
-    "catalogueActive": 244,
+    "catalogueActive": 243,
     "catalogueCancelled": 47,
     "cataloguePotential": 63,
-    "catalogueNewTooling": 125,
+    "catalogueNewTooling": 124,
     "brands": {
       "ACURA": 4,
       "AMC": 2,
@@ -29,7 +29,7 @@ window.MINI_GT_CATALOG_META = {
       "HYUNDAI": 18,
       "LANCIA": 1,
       "LAND ROVER": 3,
-      "LAMBORGHINI": 16,
+      "LAMBORGHINI": 15,
       "LEXUS": 1,
       "LOTUS": 3,
       "LINCOLN": 2,
@@ -47,7 +47,7 @@ window.MINI_GT_CATALOG_META = {
       "WESTERN STAR": 6
     },
     "collections": {
-      "IMSA Collection": 10,
+      "IMSA Collection": 9,
       "Fast & Furious Collection": 18,
       "Bond 007 Collection": 8,
       "F1 Collection": 13,
