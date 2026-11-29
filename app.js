@@ -136,20 +136,20 @@ function activeModels() {
   return state.models.filter((model) => !model.cancelled && !model.potential);
 }
 
-function catalogueModels() {
-  return activeModels().filter((model) => !model.seriesOnly);
+function isCountedModel(model) {
+  return !isAccessoriesBrand(model.brand);
 }
 
 function cancelledCount() {
-  return state.models.filter((model) => model.cancelled && !model.seriesOnly).length;
+  return state.models.filter((model) => isCountedModel(model) && model.cancelled && !model.seriesOnly).length;
 }
 
 function potentialCount() {
-  return state.models.filter((model) => model.potential).length;
+  return state.models.filter((model) => isCountedModel(model) && model.potential).length;
 }
 
 function newToolingCount() {
-  return state.models.filter((model) => model.newTooling).length;
+  return state.models.filter((model) => isCountedModel(model) && model.newTooling).length;
 }
 
 function getBrands() {
@@ -164,7 +164,7 @@ function isAccessoriesBrand(name) {
 }
 function getCollections() {
   const counts = new Map(specialCollectionOrder.map((name) => [name, 0]));
-  activeModels().forEach((model) => model.collections.forEach((collection) => counts.set(collection, (counts.get(collection) || 0) + 1)));
+  activeModels().filter(isCountedModel).forEach((model) => model.collections.forEach((collection) => counts.set(collection, (counts.get(collection) || 0) + 1)));
   const ordered = specialCollectionOrder.map((name) => ({ name, count: counts.get(name) || 0 }));
   const extras = [...counts.entries()].filter(([name]) => !specialCollectionOrder.includes(name)).sort(([a], [b]) => a.localeCompare(b, "en")).map(([name, count]) => ({ name, count }));
   return [...ordered, ...extras.filter(({ name }) => !lastCollectionOrder.includes(name)), ...lastCollectionOrder.filter((name) => counts.has(name)).map((name) => ({ name, count: counts.get(name) }))];
@@ -196,15 +196,14 @@ function filterType() {
 }
 function filterCount() {
   const counts = catalogMeta.counts || {};
-  if (state.filter.kind === "all") return counts.active ?? activeModels().length;
+  if (state.filter.kind === "all") return counts.active ?? activeModels().filter(isCountedModel).length;
   if (state.filter.kind === "status") {
     if (isPotentialFilter()) return counts.cataloguePotential ?? potentialCount();
     if (isNewToolingFilter()) return counts.catalogueNewTooling ?? newToolingCount();
     return counts.catalogueCancelled ?? cancelledCount();
   }
-  if (isSelected("brand", accessoriesBrand)) return state.models.filter(matchesCurrentFilter).length;
   const group = state.filter.kind === "brand" ? counts.brands : counts.collections;
-  return (group && group[state.filter.value]) ?? getVisibleModels().length;
+  return (group && group[state.filter.value]) ?? getVisibleModels().filter(isCountedModel).length;
 }
 function initial(value) {
   return titleCase(value).split(/\s+/).map((word) => word[0]).join("").slice(0, 2);
@@ -279,11 +278,15 @@ function renderQuickFilters() {
 
 function renderSelection() {
   const visual = visualFor(state.filter.kind, state.filter.value);
-  const count = filterCount();
+  const showCount = !isSelected("brand", accessoriesBrand);
   elements.homeHero.hidden = state.filter.kind !== "all";
   elements.title.textContent = titleCase(filterLabel());
   elements.eyebrow.textContent = filterType();
-  elements.count.textContent = `${count} ${count === 1 ? "PROTOTYPE" : "PROTOTYPES"}`;
+  elements.count.hidden = !showCount;
+  if (showCount) {
+    const count = filterCount();
+    elements.count.textContent = `${count} ${count === 1 ? "PROTOTYPE" : "PROTOTYPES"}`;
+  }
   elements.selectionImage.closest(".selection-banner").classList.toggle("is-potential", isPotentialFilter());
   elements.selectionImage.closest(".selection-banner").classList.toggle("is-new-tooling", isNewToolingFilter());
   elements.selectionLogo.hidden = Boolean(visual.none);
@@ -326,6 +329,7 @@ function brandSection(name, models) {
     : visualFor("brand", name);
   const orderedModels = [...models].sort((a, b) => Number(Boolean(a.seriesOnly)) - Number(Boolean(b.seriesOnly)));
   const hasLogo = !isAccessoriesBrand(name);
+  const count = models.filter(isCountedModel).length;
   const logo = hasLogo ? (visual.src
     ? `<span class="brand-section-logo"><img src="${escapeHtml(visual.src)}" alt="" /></span>`
     : `<span class="brand-section-logo"><b>${escapeHtml(visual.mark)}</b></span>`) : "";
@@ -334,7 +338,7 @@ function brandSection(name, models) {
     <header class="brand-section-header ${hasLogo ? "" : "is-text-only"}">
       ${logo}
       <div><h2 id="brand-${escapeHtml(slugFor(name))}">${escapeHtml(displayName)}</h2></div>
-      <span class="brand-section-count">${models.length} ${models.length === 1 ? "PROTOTYPE" : "PROTOTYPES"}</span>
+      ${isAccessoriesBrand(name) ? "" : `<span class="brand-section-count">${count} ${count === 1 ? "PROTOTYPE" : "PROTOTYPES"}</span>`}
     </header>
     <div class="brand-section-grid">${orderedModels.map(modelCard).join("")}</div>
   </section>`;
@@ -347,7 +351,9 @@ function slugFor(value) {
 function renderCards() {
   const models = getVisibleModels();
   const label = titleCase(filterLabel());
-  elements.activeFilterLine.textContent = state.search ? `Search results for “${state.search}” in “${label}”` : `${models.length} model${models.length === 1 ? "" : "s"} shown`;
+  const count = models.filter(isCountedModel).length;
+  elements.activeFilterLine.hidden = !state.search && isSelected("brand", accessoriesBrand);
+  elements.activeFilterLine.textContent = state.search ? `Search results for “${state.search}” in “${label}”` : `${count} model${count === 1 ? "" : "s"} shown`;
   elements.modelGrid.hidden = models.length === 0;
   elements.emptyState.hidden = models.length !== 0;
   const groupByBrand = state.filter.kind !== "brand";

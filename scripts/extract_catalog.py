@@ -299,6 +299,7 @@ def catalog_metadata(workbooks: list[tuple[Path, Any]], models: list[dict[str, A
         modified_dates.append(modified.date() if isinstance(modified, datetime) else modified)
     updated_at = max(modified_dates).isoformat()
 
+    models = [model for model in models if model["brand"].upper() != "ACCESSORIES"]
     active = [
         model for model in models if not model["cancelled"] and not model["potential"]
     ]
@@ -419,8 +420,6 @@ def main(source_arg: str, potential_source_arg: str | None = None, qube_source_a
                         continue
                     cancelled = False if is_potential_sheet else is_cancelled_row(sheet, row_index)
                     new_tooling = False if is_potential_sheet else is_new_tooling_row(sheet, row_index)
-                    if sheet_brand.upper() == "ACCESSORIES" and not cancelled:
-                        continue
                     model_name, collections = collection_data(raw_model)
                     if is_potential_sheet:
                         brand = model_brand(model_name, workbook_brands, "POTENTIAL")

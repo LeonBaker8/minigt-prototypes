@@ -5985,6 +5985,82 @@
     ]
   },
   {
+    "id": "accessories-03",
+    "name": "Yacht White",
+    "brand": "Accessories",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/accessories-03-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "accessories-04",
+    "name": "Container Small \"ONE\"",
+    "brand": "Accessories",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/accessories-04-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "accessories-05",
+    "name": "Container Small \"Hapag-Lloyd\"",
+    "brand": "Accessories",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/accessories-05-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "accessories-06",
+    "name": "Container Small \"Evergreen\"",
+    "brand": "Accessories",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/accessories-06-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
     "id": "potential-nissan-02",
     "name": "Nissan Silvia S15 Drift (Toys\"R\"Us Livery)",
     "brand": "NISSAN",

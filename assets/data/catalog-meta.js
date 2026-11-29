@@ -2,10 +2,10 @@ window.MINI_GT_CATALOG_META = {
   "lastUpdated": "2026-11-27",
   "counts": {
     "active": 272,
-    "cancelled": 48,
+    "cancelled": 47,
     "potential": 63,
     "catalogueActive": 244,
-    "catalogueCancelled": 48,
+    "catalogueCancelled": 47,
     "cataloguePotential": 63,
     "catalogueNewTooling": 125,
     "brands": {
