@@ -1,5 +1,5 @@
 window.MINI_GT_CATALOG_META = {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "counts": {
     "active": 268,
     "cancelled": 47,
