@@ -2341,7 +2341,7 @@
   },
   {
     "id": "hyundai-05",
-    "name": "Hyundai Ioniq 5 Taxi",
+    "name": "Hyundai Ioniq 5 Cost Guard",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2362,7 +2362,7 @@
   },
   {
     "id": "hyundai-06",
-    "name": "Hyundai Ioniq 5 Cost Guard",
+    "name": "Hyundai Ioniq 5 Gravity Gold Matte",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2383,7 +2383,7 @@
   },
   {
     "id": "hyundai-07",
-    "name": "Hyundai Ioniq 5 Gravity Gold Matte",
+    "name": "Hyundai Staria Kinder (kindergarten bus)",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2404,7 +2404,7 @@
   },
   {
     "id": "hyundai-08",
-    "name": "Hyundai Staria Kinder (kindergarten bus)",
+    "name": "Hyundai Staria Police",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "hyundai-09",
-    "name": "Hyundai Staria Police",
+    "name": "Hyundai Staria Fire Patrol",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2446,7 +2446,7 @@
   },
   {
     "id": "hyundai-10",
-    "name": "Hyundai Staria Ambulance",
+    "name": "Hyundai Staria Lounge",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2467,7 +2467,7 @@
   },
   {
     "id": "hyundai-11",
-    "name": "Hyundai Staria Fire Patrol",
+    "name": "Hyundai Casper Sienna Orange Metallic",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2488,7 +2488,7 @@
   },
   {
     "id": "hyundai-12",
-    "name": "Hyundai Staria Lounge",
+    "name": "Hyundai Casper Aero Silver Matte",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
     "date": "June 2026",
@@ -2509,48 +2509,6 @@
   },
   {
     "id": "hyundai-13",
-    "name": "Hyundai Casper Sienna Orange Metallic",
-    "brand": "HYUNDAI",
-    "event": "Hyundai Motorstudio Seoul",
-    "date": "June 2026",
-    "collections": [
-      "Korean Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/hyundai-13-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "hyundai-14",
-    "name": "Hyundai Casper Aero Silver Matte",
-    "brand": "HYUNDAI",
-    "event": "Hyundai Motorstudio Seoul",
-    "date": "June 2026",
-    "collections": [
-      "Korean Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/hyundai-14-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "hyundai-15",
     "name": "Hyundai Porter II Open-bed",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
@@ -2564,14 +2522,14 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/hyundai-15-model.png",
+        "src": "assets/images/hyundai-13-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "hyundai-16",
+    "id": "hyundai-14",
     "name": "Hyundai Porter II Box Body",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
@@ -2585,35 +2543,14 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/hyundai-16-model.png",
+        "src": "assets/images/hyundai-14-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "hyundai-17",
-    "name": "Hyundai Porter II Box Body DHL",
-    "brand": "HYUNDAI",
-    "event": "Hyundai Motorstudio Seoul",
-    "date": "June 2026",
-    "collections": [
-      "Korean Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/hyundai-17-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "hyundai-18",
+    "id": "hyundai-15",
     "name": "Hyundai i20 N Rally1 #16 2025 Rally Monte-Carlo 3rd Place",
     "brand": "HYUNDAI",
     "event": "Hyundai Motorstudio Seoul",
@@ -2627,14 +2564,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/hyundai-18-model.png",
+        "src": "assets/images/hyundai-15-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "hyundai-19",
+    "id": "hyundai-16",
     "name": "Hyundai Ioniq 5 Ultimate Red Metallic",
     "brand": "HYUNDAI",
     "event": "Korean Car Collection Poster",
@@ -2648,7 +2585,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/hyundai-19-model.png",
+        "src": "assets/images/hyundai-16-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -4803,15 +4740,15 @@
   },
   {
     "id": "nissan-25",
-    "name": "Nissan S15 SILVIA LB-Super Silhouette #555 Team MINI GT Liberty Walk 2025 Formula Drift W/ Trophy",
+    "name": "Pandem Rocket Bunny R32",
     "brand": "NISSAN",
-    "event": "Chengdu Pop Up",
+    "event": "Sema",
     "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": false,
+    "newTooling": true,
     "photos": [
       {
         "src": "assets/images/nissan-25-model.png",
@@ -4822,7 +4759,7 @@
   },
   {
     "id": "nissan-26",
-    "name": "Pandem Rocket Bunny R32",
+    "name": "Pandem Rocket Bunny R34",
     "brand": "NISSAN",
     "event": "Sema",
     "date": "2026-11-01",
@@ -4841,10 +4778,10 @@
   },
   {
     "id": "nissan-27",
-    "name": "Pandem Rocket Bunny R34",
+    "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Yukio Fausto)",
     "brand": "NISSAN",
-    "event": "Sema",
-    "date": "2026-11-01",
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -4860,25 +4797,6 @@
   },
   {
     "id": "nissan-28",
-    "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Yukio Fausto)",
-    "brand": "NISSAN",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/nissan-28-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "nissan-29",
     "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Lucas Hanazono)",
     "brand": "NISSAN",
     "event": "China Toy Expo",
@@ -4890,7 +4808,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/nissan-29-model.png",
+        "src": "assets/images/nissan-28-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -5970,10 +5888,10 @@
   },
   {
     "id": "potential-nissan-02",
-    "name": "Nissan Silvia S15 Drift (Toys\"R\"Us Livery)",
+    "name": "Nissan Silvia S15 Drift (Delphi Livery)",
     "brand": "NISSAN",
     "event": "",
-    "date": "2026-09-01",
+    "date": "2026",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -5988,26 +5906,7 @@
     ]
   },
   {
-    "id": "potential-nissan-03",
-    "name": "Nissan Silvia S15 Drift (Delphi Livery)",
-    "brand": "NISSAN",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-nissan-03-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-toyota-04",
+    "id": "potential-toyota-03",
     "name": "Toyota GR Supra LB★WORKS (White & Gold Livery)",
     "brand": "TOYOTA",
     "event": "",
@@ -6019,7 +5918,26 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-toyota-04-model.png",
+        "src": "assets/images/potential-toyota-03-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-bmw-04",
+    "name": "BMW G87 M2 (INOZETEK x STUDENT Livery)",
+    "brand": "BMW",
+    "event": "",
+    "date": "2026-09-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-bmw-04-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -6027,10 +5945,10 @@
   },
   {
     "id": "potential-bmw-05",
-    "name": "BMW G87 M2 (INOZETEK x STUDENT Livery)",
+    "name": "BMW G87 M2 (INOZETEK x STUDENT Olive Green Livery V2)",
     "brand": "BMW",
     "event": "",
-    "date": "2026-09-01",
+    "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -6045,26 +5963,7 @@
     ]
   },
   {
-    "id": "potential-bmw-06",
-    "name": "BMW G87 M2 (INOZETEK x STUDENT Olive Green Livery V2)",
-    "brand": "BMW",
-    "event": "",
-    "date": "2026-11-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-bmw-06-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-mclaren-07",
+    "id": "potential-mclaren-06",
     "name": "Mclaren 720S GT3X (TBC x INOZETEK Livery)",
     "brand": "MCLAREN",
     "event": "",
@@ -6076,14 +5975,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mclaren-07-model.png",
+        "src": "assets/images/potential-mclaren-06-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-bmw-08",
+    "id": "potential-bmw-07",
     "name": "BMW M4 GT3 EVO 610 Racing #33 China GT (TBC Livery)",
     "brand": "BMW",
     "event": "",
@@ -6095,12 +5994,31 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-bmw-08-model.png",
+        "src": "assets/images/potential-bmw-07-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-bmw-08-model-2.png",
+        "src": "assets/images/potential-bmw-07-model-2.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-bmw-08",
+    "name": "BMW M4 GT3 EVO (GAHA Racing Livery)",
+    "brand": "BMW",
+    "event": "",
+    "date": "2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-bmw-08-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -6141,35 +6059,16 @@
         "src": "assets/images/potential-bmw-10-model.png",
         "role": "model",
         "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-bmw-11",
-    "name": "BMW M4 GT3 EVO (GAHA Racing Livery)",
-    "brand": "BMW",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-bmw-11-model.png",
-        "role": "model",
-        "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-bmw-11-model-2.png",
+        "src": "assets/images/potential-bmw-10-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-aston-martin-12",
+    "id": "potential-aston-martin-11",
     "name": "Aston Martin GT3 (GAHA Racing Livery)",
     "brand": "ASTON MARTIN",
     "event": "",
@@ -6181,19 +6080,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-aston-martin-12-model.png",
+        "src": "assets/images/potential-aston-martin-11-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-aston-martin-12-model-2.png",
+        "src": "assets/images/potential-aston-martin-11-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-porsche-13",
+    "id": "potential-porsche-12",
     "name": "Porsche 911 GT3 Cup (610 Racing #53 Livery)",
     "brand": "PORSCHE",
     "event": "",
@@ -6205,20 +6104,20 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-porsche-13-model.png",
+        "src": "assets/images/potential-porsche-12-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-porsche-13-model-2.png",
+        "src": "assets/images/potential-porsche-12-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-nissan-14",
-    "name": "Nissan Silvia S15 (Fausto Racing Livery)",
+    "id": "potential-nissan-13",
+    "name": "Nissan KGC10 LB-WORKS \"HAKOSUKA\" (Black & Orange Livery)",
     "brand": "NISSAN",
     "event": "",
     "date": "2026",
@@ -6229,7 +6128,31 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-nissan-14-model.png",
+        "src": "assets/images/potential-nissan-13-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/potential-nissan-13-model-2.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-toyota-14",
+    "name": "Toyota Supra A90 LB★WORKS (White Livery)",
+    "brand": "TOYOTA",
+    "event": "",
+    "date": "2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-toyota-14-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -6237,7 +6160,7 @@
   },
   {
     "id": "potential-nissan-15",
-    "name": "Nissan KGC10 LB-WORKS \"HAKOSUKA\" (Black & Orange Livery)",
+    "name": "Nissan LB-ER34 Super Silhouette SKYLINE (Blue & Black Livery)",
     "brand": "NISSAN",
     "event": "",
     "date": "2026",
@@ -6251,54 +6174,11 @@
         "src": "assets/images/potential-nissan-15-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/potential-nissan-15-model-2.png",
-        "role": "model",
-        "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-toyota-16",
-    "name": "Toyota Supra A90 LB★WORKS (White Livery)",
-    "brand": "TOYOTA",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-toyota-16-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-nissan-17",
-    "name": "Nissan LB-ER34 Super Silhouette SKYLINE (Blue & Black Livery)",
-    "brand": "NISSAN",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-nissan-17-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-lamborghini-18",
+    "id": "potential-lamborghini-16",
     "name": "Lamborghini Miura GTR LB-Silhouette WORKS (Black Livery)",
     "brand": "LAMBORGHINI",
     "event": "",
@@ -6310,14 +6190,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-lamborghini-18-model.png",
+        "src": "assets/images/potential-lamborghini-16-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-lamborghini-19",
+    "id": "potential-lamborghini-17",
     "name": "Lamborghini Miura GTR LB-Silhouette WORKS (White Collet Livery)",
     "brand": "LAMBORGHINI",
     "event": "",
@@ -6329,14 +6209,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-lamborghini-19-model.png",
+        "src": "assets/images/potential-lamborghini-17-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-chevrolet-20",
+    "id": "potential-chevrolet-18",
     "name": "Chevrolet Corvette C8 LB-Silhouette WORKS (Fighter Livery)",
     "brand": "CHEVROLET",
     "event": "",
@@ -6348,14 +6228,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-chevrolet-20-model.png",
+        "src": "assets/images/potential-chevrolet-18-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-nissan-21",
+    "id": "potential-nissan-19",
     "name": "Nissan GT-R R35 LB-WORKS Type 1.5 (Yellow Livery)",
     "brand": "NISSAN",
     "event": "",
@@ -6367,14 +6247,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-nissan-21-model.png",
+        "src": "assets/images/potential-nissan-19-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-daihatsu-22",
+    "id": "potential-daihatsu-20",
     "name": "Daihatsu COPEN GT-K LB-WORKS Type.2 (Silver & Blue Livery)",
     "brand": "DAIHATSU",
     "event": "",
@@ -6386,19 +6266,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-daihatsu-22-model.png",
+        "src": "assets/images/potential-daihatsu-20-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-daihatsu-22-model-2.png",
+        "src": "assets/images/potential-daihatsu-20-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-lamborghini-23",
+    "id": "potential-lamborghini-21",
     "name": "Lamborghini Huracan GT LB★WORKS (Tokyo Auto Salon 2026 Black Livery)",
     "brand": "LAMBORGHINI",
     "event": "",
@@ -6410,19 +6290,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-lamborghini-23-model.png",
+        "src": "assets/images/potential-lamborghini-21-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-lamborghini-23-model-2.png",
+        "src": "assets/images/potential-lamborghini-21-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-toyota-24",
+    "id": "potential-toyota-22",
     "name": "Toyota Supra A90 LB★WORKS (Silver & Blue Livery)",
     "brand": "TOYOTA",
     "event": "",
@@ -6434,14 +6314,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-toyota-24-model.png",
+        "src": "assets/images/potential-toyota-22-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mazda-25",
+    "id": "potential-mazda-23",
     "name": "MAZDA FD3S LB-Super Silhouette (Black Athlete)",
     "brand": "MAZDA",
     "event": "",
@@ -6453,14 +6333,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mazda-25-model.png",
+        "src": "assets/images/potential-mazda-23-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-nissan-26",
+    "id": "potential-nissan-24",
     "name": "NISSAN GT-R R35 LB-WORKS Type 2 (Tokyo Custom Light Blue Livery)",
     "brand": "NISSAN",
     "event": "",
@@ -6472,19 +6352,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-nissan-26-model.png",
+        "src": "assets/images/potential-nissan-24-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-nissan-26-model-2.png",
+        "src": "assets/images/potential-nissan-24-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-daihatsu-27",
+    "id": "potential-daihatsu-25",
     "name": "Daihatsu COPEN GT-K LB-WORKS Type.2 (Light Blue Livery)",
     "brand": "DAIHATSU",
     "event": "",
@@ -6496,14 +6376,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-daihatsu-27-model.png",
+        "src": "assets/images/potential-daihatsu-25-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mazda-28",
+    "id": "potential-mazda-26",
     "name": "Mazda Roadster ND LB-WORKS (Tokyo Auto Salon 2025 White Livery)",
     "brand": "MAZDA",
     "event": "",
@@ -6515,14 +6395,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mazda-28-model.png",
+        "src": "assets/images/potential-mazda-26-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-nissan-29",
+    "id": "potential-nissan-27",
     "name": "Nissan LB-ER34 Super Silhouette SKYLINE (Midnight Purple Livery)",
     "brand": "NISSAN",
     "event": "",
@@ -6534,14 +6414,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-nissan-29-model.png",
+        "src": "assets/images/potential-nissan-27-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-nissan-30",
+    "id": "potential-nissan-28",
     "name": "Nissan Silvia S15 (Advan Livery)",
     "brand": "NISSAN",
     "event": "",
@@ -6553,14 +6433,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-nissan-30-model.png",
+        "src": "assets/images/potential-nissan-28-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-bmw-31",
+    "id": "potential-bmw-29",
     "name": "BMW M3 (E30) GR. A Rally #5",
     "brand": "BMW",
     "event": "",
@@ -6572,14 +6452,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-bmw-31-model.png",
+        "src": "assets/images/potential-bmw-29-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-aston-martin-32",
+    "id": "potential-aston-martin-30",
     "name": "Aston Martin Vantage GT3 Evo #19 van der Steur Racing 2025 IMSA Daytona 24 Hrs",
     "brand": "ASTON MARTIN",
     "event": "",
@@ -6591,14 +6471,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-aston-martin-32-model.png",
+        "src": "assets/images/potential-aston-martin-30-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mercedes-33",
+    "id": "potential-mercedes-31",
     "name": "Mercedes-AMG GT3 EVO #69 GetSpeed 2025 IMSA Daytona 24 Hrs",
     "brand": "MERCEDES",
     "event": "",
@@ -6610,19 +6490,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mercedes-33-model.png",
+        "src": "assets/images/potential-mercedes-31-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-mercedes-33-model-2.png",
+        "src": "assets/images/potential-mercedes-31-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mercedes-34",
+    "id": "potential-mercedes-32",
     "name": "Mercedes-AMG GT3 EVO #80 Lone Star Racing 2025 IMSA Daytona 24 Hrs",
     "brand": "MERCEDES",
     "event": "",
@@ -6634,14 +6514,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mercedes-34-model.png",
+        "src": "assets/images/potential-mercedes-32-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-lamborghini-35",
+    "id": "potential-lamborghini-33",
     "name": "Lamborghini Huracan GT3 EVO2 #45 DEX Wayne Taylor Racing 2026 IMSA Daytona 24 Hrs",
     "brand": "LAMBORGHINI",
     "event": "",
@@ -6653,19 +6533,19 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-lamborghini-35-model.png",
+        "src": "assets/images/potential-lamborghini-33-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-lamborghini-35-model-2.png",
+        "src": "assets/images/potential-lamborghini-33-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-ford-36",
+    "id": "potential-ford-34",
     "name": "Ford Mustang GT3 #64 Ford Racing 2026 IMSA Daytona 24 Hrs",
     "brand": "FORD",
     "event": "",
@@ -6677,14 +6557,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-ford-36-model.png",
+        "src": "assets/images/potential-ford-34-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-ford-37",
+    "id": "potential-ford-35",
     "name": "Ford Mustang GT3 #64 Ford Multimatic Motorsports 2025 IMSA VIR",
     "brand": "FORD",
     "event": "",
@@ -6696,7 +6576,55 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-ford-37-model.png",
+        "src": "assets/images/potential-ford-35-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-bmw-36",
+    "name": "BMW M4 GT3 EVO #96 Turner Motorsport 2026 IMSA Daytona 24 Hrs",
+    "brand": "BMW",
+    "event": "",
+    "date": "2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-bmw-36-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/potential-bmw-36-model-2.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-bmw-37",
+    "name": "BMW M4 GT3 EVO #3 Schubert Motorsport 2026 DTM Zanvoort Race 2 Winner",
+    "brand": "BMW",
+    "event": "",
+    "date": "2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-bmw-37-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/potential-bmw-37-model-2.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -6704,7 +6632,7 @@
   },
   {
     "id": "potential-bmw-38",
-    "name": "BMW M4 GT3 EVO #96 Turner Motorsport 2026 IMSA Daytona 24 Hrs",
+    "name": "BMW M4 CS Riviera Blue",
     "brand": "BMW",
     "event": "",
     "date": "2026",
@@ -6718,59 +6646,11 @@
         "src": "assets/images/potential-bmw-38-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/potential-bmw-38-model-2.png",
-        "role": "model",
-        "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-bmw-39",
-    "name": "BMW M4 GT3 EVO #3 Schubert Motorsport 2026 DTM Zanvoort Race 2 Winner",
-    "brand": "BMW",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-bmw-39-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/potential-bmw-39-model-2.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-bmw-40",
-    "name": "BMW M4 CS Riviera Blue",
-    "brand": "BMW",
-    "event": "",
-    "date": "2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-bmw-40-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-honda-41",
+    "id": "potential-honda-39",
     "name": "Honda Prelude Racing Blue Pear",
     "brand": "HONDA",
     "event": "",
@@ -6782,14 +6662,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-honda-41-model.png",
+        "src": "assets/images/potential-honda-39-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-ford-42",
+    "id": "potential-ford-40",
     "name": "Ford Mustang GT3 EVO Ford Performance \"Sweepstakes\" 125 Years Heritage Livery",
     "brand": "FORD",
     "event": "",
@@ -6801,7 +6681,45 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-ford-42-model.png",
+        "src": "assets/images/potential-ford-40-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-mazda-41",
+    "name": "Mazda AZ-1 Liberty Walk LB40 Yellow",
+    "brand": "MAZDA",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-mazda-41-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-mazda-42",
+    "name": "Mazda AZ-1 Liberty Walk LB40 Renown",
+    "brand": "MAZDA",
+    "event": "",
+    "date": "2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-mazda-42-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -6809,10 +6727,10 @@
   },
   {
     "id": "potential-mazda-43",
-    "name": "Mazda AZ-1 Liberty Walk LB40 Renown",
+    "name": "Mazda AZ-1 Liberty Walk LB40 Blueberry",
     "brand": "MAZDA",
     "event": "",
-    "date": "2026",
+    "date": "2025",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -6827,26 +6745,7 @@
     ]
   },
   {
-    "id": "potential-mazda-44",
-    "name": "Mazda AZ-1 Liberty Walk LB40 Blueberry",
-    "brand": "MAZDA",
-    "event": "",
-    "date": "2025",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-mazda-44-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-porsche-45",
+    "id": "potential-porsche-44",
     "name": "Porsche 911 GT3 R EVO \"The Boring Concept\"",
     "brand": "PORSCHE",
     "event": "",
@@ -6858,14 +6757,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-porsche-45-model.png",
+        "src": "assets/images/potential-porsche-44-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mazda-46",
+    "id": "potential-mazda-45",
     "name": "Mazda RX-7 LB-Super Silhouette \"Meiji Livery\"",
     "brand": "MAZDA",
     "event": "",
@@ -6877,12 +6776,31 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mazda-46-model.png",
+        "src": "assets/images/potential-mazda-45-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/potential-mazda-46-model-2.png",
+        "src": "assets/images/potential-mazda-45-model-2.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-mazda-46",
+    "name": "Mazda RX-7 LB-Super Silhouette \"Grey\"",
+    "brand": "MAZDA",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-mazda-46-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -7047,7 +6965,7 @@
   },
   {
     "id": "potential-nissan-55",
-    "name": "Nissan 180SX LB-Super Silhouette (the Venti livery)",
+    "name": "Nissan GT-R R33 LB-Silhouette WORKS (the Venti Livery)",
     "brand": "NISSAN",
     "event": "",
     "date": "Nov-2026",
@@ -7066,10 +6984,10 @@
   },
   {
     "id": "potential-nissan-56",
-    "name": "Nissan GT-R R33 LB-Silhouette WORKS (the Venti Livery)",
+    "name": "Nissan GT-R R35 LB-Silhouette WORKS (TBC Livery)",
     "brand": "NISSAN",
     "event": "",
-    "date": "Nov-2026",
+    "date": "July 2026",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -7085,10 +7003,10 @@
   },
   {
     "id": "potential-nissan-57",
-    "name": "Nissan GT-R R35 LB-Silhouette WORKS (TBC Livery)",
+    "name": "Nissan GT-R R35 LB-WORKS (TBC x Inozetek)",
     "brand": "NISSAN",
     "event": "",
-    "date": "July 2026",
+    "date": "March-2026",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -7103,26 +7021,7 @@
     ]
   },
   {
-    "id": "potential-nissan-58",
-    "name": "Nissan GT-R R35 LB-WORKS (TBC x Inozetek)",
-    "brand": "NISSAN",
-    "event": "",
-    "date": "March-2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": true,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/potential-nissan-58-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "potential-bmw-59",
+    "id": "potential-bmw-58",
     "name": "BMW G87 M2 (Miltek x Blackfish)",
     "brand": "BMW",
     "event": "",
@@ -7134,14 +7033,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-bmw-59-model.png",
+        "src": "assets/images/potential-bmw-58-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-mclaren-60",
+    "id": "potential-mclaren-59",
     "name": "McLaren 720S LB-WORKS (Viper Metallic Green)",
     "brand": "MCLAREN",
     "event": "",
@@ -7153,14 +7052,14 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mclaren-60-model.png",
+        "src": "assets/images/potential-mclaren-59-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "potential-abarth-61",
+    "id": "potential-abarth-60",
     "name": "Abarth 595 LB★WORKS (Inozetek x Blackfish)",
     "brand": "ABARTH",
     "event": "",
@@ -7172,7 +7071,26 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-abarth-61-model.png",
+        "src": "assets/images/potential-abarth-60-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-nissan-61",
+    "name": "Nissan 180SX LB-Super Silhouette (the Venti livery)",
+    "brand": "NISSAN",
+    "event": "",
+    "date": "Nov-2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-nissan-61-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -7249,6 +7167,44 @@
     "photos": [
       {
         "src": "assets/images/potential-nissan-65-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-nissan-66",
+    "name": "Nissan 180SX LB-Super Silhouette (Stabberlife)",
+    "brand": "NISSAN",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-nissan-66-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-mini-67",
+    "name": "Pandem Rocket Bunny R32 (ToysRUs MINI GT Livery)",
+    "brand": "MINI",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-mini-67-model.png",
         "role": "model",
         "label": "MINI GT model"
       }

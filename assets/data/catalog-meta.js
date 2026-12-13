@@ -1,12 +1,12 @@
 window.MINI_GT_CATALOG_META = {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-13",
   "counts": {
-    "active": 268,
+    "active": 264,
     "cancelled": 47,
-    "potential": 64,
-    "catalogueActive": 240,
+    "potential": 66,
+    "catalogueActive": 236,
     "catalogueCancelled": 47,
-    "cataloguePotential": 64,
+    "cataloguePotential": 66,
     "catalogueNewTooling": 124,
     "brands": {
       "ACURA": 3,
@@ -26,7 +26,7 @@ window.MINI_GT_CATALOG_META = {
       "FIAT": 1,
       "HARLEY DAVIDSON": 2,
       "HONDA": 14,
-      "HYUNDAI": 18,
+      "HYUNDAI": 15,
       "LANCIA": 1,
       "LAND ROVER": 3,
       "LAMBORGHINI": 15,
@@ -38,7 +38,7 @@ window.MINI_GT_CATALOG_META = {
       "MERCEDES": 22,
       "MITSUBISHI": 2,
       "MINI": 2,
-      "NISSAN": 20,
+      "NISSAN": 19,
       "PORSCHE": 9,
       "SCANIA": 5,
       "TOYOTA": 18,
@@ -53,7 +53,7 @@ window.MINI_GT_CATALOG_META = {
       "F1 Collection": 13,
       "Senna Collection": 1,
       "Motorbike Collection": 3,
-      "Korean Collection": 18,
+      "Korean Collection": 15,
       "Qube Carz Collection": 28
     }
   }
