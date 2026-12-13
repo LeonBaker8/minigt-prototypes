@@ -3,10 +3,10 @@ window.MINI_GT_CATALOG_META = {
   "counts": {
     "active": 264,
     "cancelled": 47,
-    "potential": 66,
+    "potential": 67,
     "catalogueActive": 236,
     "catalogueCancelled": 47,
-    "cataloguePotential": 66,
+    "cataloguePotential": 67,
     "catalogueNewTooling": 124,
     "brands": {
       "ACURA": 3,

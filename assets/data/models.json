@@ -7192,9 +7192,9 @@
     ]
   },
   {
-    "id": "potential-mini-67",
-    "name": "Pandem Rocket Bunny R32 (ToysRUs MINI GT Livery)",
-    "brand": "MINI",
+    "id": "potential-nissan-67",
+    "name": "Nissan Pandem Rocket Bunny R32 (ToysRUs MINI GT Livery)",
+    "brand": "NISSAN",
     "event": "",
     "date": "December 2026",
     "collections": [],
@@ -7204,7 +7204,26 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/potential-mini-67-model.png",
+        "src": "assets/images/potential-nissan-67-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-toyota-68",
+    "name": "Toyota GT86 (ZN6) \"The Boring Concept\"",
+    "brand": "TOYOTA",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-toyota-68-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
