@@ -80,25 +80,6 @@
     ]
   },
   {
-    "id": "alfa-romeo-02",
-    "name": "Alfa Romeo 33 Stradale Green",
-    "brand": "ALFA ROMEO",
-    "event": "Essen Motor Show",
-    "date": "2026-11-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/alfa-romeo-02-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
     "id": "aston-martin-02",
     "name": "Aston Martin Vulcan",
     "brand": "ASTON MARTIN",
@@ -1205,48 +1186,6 @@
     ]
   },
   {
-    "id": "dodge-04",
-    "name": "Dodge Carger 1970 \"Fast & Furious 4\"",
-    "brand": "DODGE",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
-    "collections": [
-      "Fast & Furious Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/dodge-04-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "dodge-05",
-    "name": "Dodge Charger 1970",
-    "brand": "DODGE",
-    "event": "Australian Diecast Expo",
-    "date": "2026-08-01",
-    "collections": [
-      "Fast & Furious Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/dodge-05-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
     "id": "ferrari-02",
     "name": "Ferrari F40 (Open Headlights)",
     "brand": "FERRARI",
@@ -1256,7 +1195,7 @@
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": true,
+    "newTooling": false,
     "photos": [
       {
         "src": "assets/images/ferrari-02-model.png",
@@ -1267,10 +1206,10 @@
   },
   {
     "id": "ferrari-03",
-    "name": "Ferrari F40 (Closed Headlights)",
+    "name": "Ferrari SF90 XX Stradale Matt Black Charles Leclerc Edition",
     "brand": "FERRARI",
-    "event": "",
-    "date": "2025",
+    "event": "Indonesian Modification Expo",
+    "date": "October 2026",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -1286,29 +1225,34 @@
   },
   {
     "id": "ferrari-04",
-    "name": "Ferrari F50 Coupe Rosso Corsa",
+    "name": "Ferrari SF90 XX Stradale Giallo Modena",
     "brand": "FERRARI",
-    "event": "",
-    "date": "2025",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": true,
+    "newTooling": false,
     "photos": [
       {
         "src": "assets/images/ferrari-04-model.png",
         "role": "model",
         "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/ferrari-04-detail.png",
+        "role": "additional",
+        "label": "Additional photo"
       }
     ]
   },
   {
     "id": "ferrari-05",
-    "name": "Ferrari SF90 XX Stradale Matt Black Charles Leclerc Edition",
+    "name": "Ferrari Testarossa Spider (Open Headlights)",
     "brand": "FERRARI",
-    "event": "Indonesian Modification Expo",
-    "date": "October 2026",
+    "event": "",
+    "date": "2025",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -1324,10 +1268,10 @@
   },
   {
     "id": "ferrari-06",
-    "name": "Ferrari SF90 XX Stradale Giallo Modena",
+    "name": "Ferrari Testarossa Spider Bianco",
     "brand": "FERRARI",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
+    "event": "",
+    "date": "2025",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -1338,17 +1282,12 @@
         "src": "assets/images/ferrari-06-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/ferrari-06-detail.png",
-        "role": "additional",
-        "label": "Additional photo"
       }
     ]
   },
   {
     "id": "ferrari-07",
-    "name": "Ferrari Testarossa Spider (Open Headlights)",
+    "name": "Ferrari 512 TR (Open Headlights)",
     "brand": "FERRARI",
     "event": "",
     "date": "2025",
@@ -1367,15 +1306,15 @@
   },
   {
     "id": "ferrari-08",
-    "name": "Ferrari Testarossa Spider Bianco",
+    "name": "Ferrari F80 Rosso Corsa (Active Rear Wing)",
     "brand": "FERRARI",
-    "event": "",
-    "date": "2025",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": false,
+    "newTooling": true,
     "photos": [
       {
         "src": "assets/images/ferrari-08-model.png",
@@ -1386,10 +1325,10 @@
   },
   {
     "id": "ferrari-09",
-    "name": "Ferrari 512 TR (Open Headlights)",
+    "name": "Ferrari F80 Rosso Supercar",
     "brand": "FERRARI",
-    "event": "",
-    "date": "2025",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -1405,26 +1344,7 @@
   },
   {
     "id": "ferrari-10",
-    "name": "Ferrari F80 Yellow Giallo Modena (Active Rear Wing)",
-    "brand": "FERRARI",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/ferrari-10-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "ferrari-11",
-    "name": "Ferrari F80 Rosso Corsa (Active Rear Wing)",
+    "name": "Ferrari FXX-K Evo",
     "brand": "FERRARI",
     "event": "Malaysia Diecast Expo",
     "date": "2026-05-01",
@@ -1435,6 +1355,27 @@
     "newTooling": true,
     "photos": [
       {
+        "src": "assets/images/ferrari-10-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "ferrari-11",
+    "name": "Ferrari SF-23 2023 Las Vegas Grand Prix #16 Charles Leclerc",
+    "brand": "FERRARI",
+    "event": "Indonesian Modification Expo",
+    "date": "October 2026",
+    "collections": [
+      "F1 Collection"
+    ],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
         "src": "assets/images/ferrari-11-model.png",
         "role": "model",
         "label": "MINI GT model"
@@ -1443,11 +1384,13 @@
   },
   {
     "id": "ferrari-12",
-    "name": "Ferrari F80 Rosso Supercar",
+    "name": "Ferrari SF-23 2023 Las Vegas Grand Prix #55 Carlos Sainz",
     "brand": "FERRARI",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
-    "collections": [],
+    "event": "Indonesian Modification Expo",
+    "date": "October 2026",
+    "collections": [
+      "F1 Collection"
+    ],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
@@ -1462,15 +1405,15 @@
   },
   {
     "id": "ferrari-13",
-    "name": "Ferrari FXX-K Evo",
+    "name": "Ferrari 499P Modificata Nero Giallo",
     "brand": "FERRARI",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
+    "event": "Indonesian Modification Expo",
+    "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": true,
+    "newTooling": false,
     "photos": [
       {
         "src": "assets/images/ferrari-13-model.png",
@@ -1481,13 +1424,11 @@
   },
   {
     "id": "ferrari-14",
-    "name": "Ferrari SF-23 2023 Las Vegas Grand Prix #16 Charles Leclerc",
+    "name": "Ferrari SF90 Assetto Fiorano",
     "brand": "FERRARI",
     "event": "Indonesian Modification Expo",
-    "date": "October 2026",
-    "collections": [
-      "F1 Collection"
-    ],
+    "date": "2026-10-01",
+    "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
@@ -1502,65 +1443,6 @@
   },
   {
     "id": "ferrari-15",
-    "name": "Ferrari SF-23 2023 Las Vegas Grand Prix #55 Carlos Sainz",
-    "brand": "FERRARI",
-    "event": "Indonesian Modification Expo",
-    "date": "October 2026",
-    "collections": [
-      "F1 Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/ferrari-15-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "ferrari-16",
-    "name": "Ferrari 499P Modificata Nero Giallo",
-    "brand": "FERRARI",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/ferrari-16-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "ferrari-17",
-    "name": "Ferrari SF90 Assetto Fiorano",
-    "brand": "FERRARI",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/ferrari-17-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "ferrari-18",
     "name": "Ferrari SF90 Stradale Assetto Fiorano \"Grigio Scuro\"",
     "brand": "FERRARI",
     "event": "Chengdu Pop Up",
@@ -1572,7 +1454,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/ferrari-18-model.png",
+        "src": "assets/images/ferrari-15-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -2191,12 +2073,12 @@
   },
   {
     "id": "honda-16",
-    "name": "Honda S2000",
+    "name": "Honda Goldwing 1800",
     "brand": "HONDA",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [
-      "Fast & Furious Collection"
+      "Motorbike Collection"
     ],
     "seriesOnly": false,
     "cancelled": false,
@@ -2207,22 +2089,17 @@
         "src": "assets/images/honda-16-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/honda-16-detail.png",
-        "role": "additional",
-        "label": "Additional photo"
       }
     ]
   },
   {
     "id": "honda-17",
-    "name": "Honda Goldwing 1800",
+    "name": "Honda NSX Fortune Veilside \"Fast & Furious Tokyo Drift\"",
     "brand": "HONDA",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
     "collections": [
-      "Motorbike Collection"
+      "Fast & Furious Collection"
     ],
     "seriesOnly": false,
     "cancelled": false,
@@ -2238,27 +2115,6 @@
   },
   {
     "id": "honda-18",
-    "name": "Honda NSX Fortune Veilside \"Fast & Furious Tokyo Drift\"",
-    "brand": "HONDA",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [
-      "Fast & Furious Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/honda-18-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "honda-19",
     "name": "Honda S660 LB-WORKS ver.2",
     "brand": "HONDA",
     "event": "Chengdu Pop Up",
@@ -2270,7 +2126,7 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/honda-19-model.png",
+        "src": "assets/images/honda-18-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -2655,32 +2511,6 @@
   },
   {
     "id": "land-rover-04",
-    "name": "Land Rover Defender 110 SVX \"Spectre\"",
-    "brand": "LAND ROVER",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
-    "collections": [
-      "Bond 007 Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/land-rover-04-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/land-rover-04-real-car.png",
-        "role": "realCar",
-        "label": "Real Photo"
-      }
-    ]
-  },
-  {
-    "id": "land-rover-05",
     "name": "Range Rover Classic Camel Trophy Sumatra 1981 Leyland Service Vehicle",
     "brand": "LAND ROVER",
     "event": "Hobby Expo China",
@@ -2692,7 +2522,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/land-rover-05-model.png",
+        "src": "assets/images/land-rover-04-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
