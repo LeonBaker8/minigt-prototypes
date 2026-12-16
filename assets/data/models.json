@@ -314,13 +314,11 @@
   },
   {
     "id": "aston-martin-13",
-    "name": "Aston Martin DB5 \"Goldfinger\"",
+    "name": "Aston Martin Valhalla Lunar White",
     "brand": "ASTON MARTIN",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
-    "collections": [
-      "Bond 007 Collection"
-    ],
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
+    "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
@@ -335,25 +333,6 @@
   },
   {
     "id": "aston-martin-14",
-    "name": "Aston Martin Valhalla Lunar White",
-    "brand": "ASTON MARTIN",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/aston-martin-14-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "aston-martin-15",
     "name": "Aston Martin Vantage GT3 Evo #44 Magnus Racing 2025 IMSA Watkins Glen 6 Hrs",
     "brand": "ASTON MARTIN",
     "event": "Chengdu Pop Up",
@@ -367,7 +346,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/aston-martin-15-model.png",
+        "src": "assets/images/aston-martin-14-model.png",
         "role": "model",
         "label": "MINI GT model"
       }

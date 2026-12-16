@@ -1,17 +1,17 @@
 window.MINI_GT_CATALOG_META = {
   "lastUpdated": "2026-12-16",
   "counts": {
-    "active": 256,
+    "active": 255,
     "cancelled": 47,
     "potential": 67,
-    "catalogueActive": 228,
+    "catalogueActive": 227,
     "catalogueCancelled": 47,
     "cataloguePotential": 67,
     "catalogueNewTooling": 119,
     "brands": {
       "ACURA": 3,
       "AMC": 2,
-      "ASTON MARTIN": 13,
+      "ASTON MARTIN": 12,
       "BENTLEY": 2,
       "BMW": 18,
       "BUGATTI": 5,
@@ -48,7 +48,7 @@ window.MINI_GT_CATALOG_META = {
     "collections": {
       "IMSA Collection": 7,
       "Fast & Furious Collection": 15,
-      "Bond 007 Collection": 7,
+      "Bond 007 Collection": 6,
       "F1 Collection": 13,
       "Senna Collection": 1,
       "Motorbike Collection": 3,
