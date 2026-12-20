@@ -7039,6 +7039,106 @@
     ]
   },
   {
+    "id": "potential-mazda-69",
+    "name": "Mazda RX-7 LB-Super Silhouette (Adidas Livery)",
+    "brand": "MAZDA",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-mazda-69-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-nissan-70",
+    "name": "Nissan 180SX LB-Super Silhouette (Sakura Livery)",
+    "brand": "NISSAN",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-nissan-70-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-chevrolet-71",
+    "name": "Chevrolet Corvette Z06 (The Boring Concept Livery)",
+    "brand": "CHEVROLET",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-chevrolet-71-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/potential-chevrolet-71-model-2.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-nissan-72",
+    "name": "Nissan 180SX LB-Super Silhouette (Stance Garage Taiwan Livery)",
+    "brand": "NISSAN",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-nissan-72-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "potential-nissan-73",
+    "name": "Nissan 180SX LB-Super Silhouette (Yokohama Livery)",
+    "brand": "NISSAN",
+    "event": "",
+    "date": "December 2026",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": true,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/potential-nissan-73-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
     "id": "qube-carz-02",
     "name": "Porsche 911 Carrera RS 2.7 Orange",
     "brand": "PORSCHE",

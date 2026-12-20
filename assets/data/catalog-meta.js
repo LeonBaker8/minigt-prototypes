@@ -1,12 +1,12 @@
 window.MINI_GT_CATALOG_META = {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-20",
   "counts": {
     "active": 255,
     "cancelled": 47,
-    "potential": 67,
+    "potential": 72,
     "catalogueActive": 227,
     "catalogueCancelled": 47,
-    "cataloguePotential": 67,
+    "cataloguePotential": 72,
     "catalogueNewTooling": 119,
     "brands": {
       "ACURA": 3,
