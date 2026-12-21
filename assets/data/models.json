@@ -528,10 +528,10 @@
   },
   {
     "id": "bmw-08",
-    "name": "BMW Z8 Red",
+    "name": "BMW Z8 Black",
     "brand": "BMW",
-    "event": "Chengdu Pop Up",
-    "date": "2026-11-01",
+    "event": "Alloy Shanghai Car Club",
+    "date": "2026-08-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -547,15 +547,17 @@
   },
   {
     "id": "bmw-09",
-    "name": "BMW Z8 Black",
+    "name": "BMW M Hybrid V8 2026",
     "brand": "BMW",
-    "event": "Alloy Shanghai Car Club",
-    "date": "2026-08-01",
-    "collections": [],
+    "event": "Salao Diecast Brazil 7",
+    "date": "2026-07-01",
+    "collections": [
+      "IMSA Collection"
+    ],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": false,
+    "newTooling": true,
     "photos": [
       {
         "src": "assets/images/bmw-09-model.png",
@@ -566,13 +568,11 @@
   },
   {
     "id": "bmw-10",
-    "name": "BMW M Hybrid V8 2026",
+    "name": "BMW M3 (E30) GR. A Rally #10 Motul",
     "brand": "BMW",
-    "event": "Salao Diecast Brazil 7",
-    "date": "2026-07-01",
-    "collections": [
-      "IMSA Collection"
-    ],
+    "event": "Australian Diecast Expo",
+    "date": "2026-08-01",
+    "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
@@ -587,15 +587,15 @@
   },
   {
     "id": "bmw-11",
-    "name": "BMW M3 (E30) GR. A Rally #10 Motul",
+    "name": "BMW M3 (E30) GR. A Rally #14 Motul",
     "brand": "BMW",
-    "event": "Australian Diecast Expo",
-    "date": "2026-08-01",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": true,
+    "newTooling": false,
     "photos": [
       {
         "src": "assets/images/bmw-11-model.png",
@@ -606,10 +606,10 @@
   },
   {
     "id": "bmw-12",
-    "name": "BMW M3 (E30) GR. A Rally #14 Motul",
+    "name": "BMW M5 G90 Purple",
     "brand": "BMW",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -625,25 +625,6 @@
   },
   {
     "id": "bmw-13",
-    "name": "BMW M5 G90 Purple",
-    "brand": "BMW",
-    "event": "Chengdu Pop Up",
-    "date": "2026-11-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/bmw-13-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "bmw-14",
     "name": "BMW M3 Touring GT3 April Fool's Day Livery 2025",
     "brand": "BMW",
     "event": "Before The Drop #4",
@@ -655,20 +636,39 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/bmw-14-model.png",
+        "src": "assets/images/bmw-13-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/bmw-14-detail.png",
+        "src": "assets/images/bmw-13-detail.png",
         "role": "additional",
         "label": "Additional photo"
       }
     ]
   },
   {
-    "id": "bmw-15",
+    "id": "bmw-14",
     "name": "BMW M3 Touring GT3 NLS Presentation 2026",
+    "brand": "BMW",
+    "event": "Before The Drop #4",
+    "date": "2026-10-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
+        "src": "assets/images/bmw-14-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "bmw-15",
+    "name": "BMW M3 Touring GT3 NLS 2026",
     "brand": "BMW",
     "event": "Before The Drop #4",
     "date": "2026-10-01",
@@ -687,7 +687,7 @@
   },
   {
     "id": "bmw-16",
-    "name": "BMW M3 Touring GT3 NLS 2026",
+    "name": "BMW M3 Touring GT3 #81 Schubert Motorsport 2026 Nürburgring 24 Hrs 2026",
     "brand": "BMW",
     "event": "Before The Drop #4",
     "date": "2026-10-01",
@@ -706,7 +706,7 @@
   },
   {
     "id": "bmw-17",
-    "name": "BMW M3 Touring GT3 #81 Schubert Motorsport 2026 Nürburgring 24 Hrs 2026",
+    "name": "BMW M3 Touring GT3 #81 CrowdStrike 24 Hours of Spa 2026 Promotional Car with Roof Box",
     "brand": "BMW",
     "event": "Before The Drop #4",
     "date": "2026-10-01",
@@ -720,12 +720,17 @@
         "src": "assets/images/bmw-17-model.png",
         "role": "model",
         "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/bmw-17-detail.png",
+        "role": "additional",
+        "label": "Additional photo"
       }
     ]
   },
   {
     "id": "bmw-18",
-    "name": "BMW M3 Touring GT3 #81 CrowdStrike 24 Hours of Spa 2026 Promotional Car with Roof Box",
+    "name": "BMW M3 Touring GT3 #81 Goodwood Festival of Speed 2026",
     "brand": "BMW",
     "event": "Before The Drop #4",
     "date": "2026-10-01",
@@ -739,35 +744,11 @@
         "src": "assets/images/bmw-18-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/bmw-18-detail.png",
-        "role": "additional",
-        "label": "Additional photo"
       }
     ]
   },
   {
     "id": "bmw-19",
-    "name": "BMW M3 Touring GT3 #81 Goodwood Festival of Speed 2026",
-    "brand": "BMW",
-    "event": "Before The Drop #4",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/bmw-19-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "bmw-20",
     "name": "BMW M2 G87",
     "brand": "BMW",
     "event": "Sema",
@@ -779,7 +760,7 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/bmw-20-model.png",
+        "src": "assets/images/bmw-19-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -1917,7 +1898,7 @@
   },
   {
     "id": "honda-09",
-    "name": "Honda Super-One White",
+    "name": "Honda Super-One Black",
     "brand": "HONDA",
     "event": "",
     "date": "2026",
@@ -1936,10 +1917,10 @@
   },
   {
     "id": "honda-10",
-    "name": "Honda Super-One Black",
+    "name": "Honda Super-One Camouflage Livery",
     "brand": "HONDA",
-    "event": "",
-    "date": "2026",
+    "event": "Indonesian Modification Expo",
+    "date": "October 2026",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -1955,25 +1936,6 @@
   },
   {
     "id": "honda-11",
-    "name": "Honda Super-One Camouflage Livery",
-    "brand": "HONDA",
-    "event": "Indonesian Modification Expo",
-    "date": "October 2026",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/honda-11-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "honda-12",
     "name": "HONDA NSX (NA1) LB★WORKS Silver",
     "brand": "HONDA",
     "event": "Alloy Shanghai Car Club",
@@ -1985,6 +1947,25 @@
     "newTooling": true,
     "photos": [
       {
+        "src": "assets/images/honda-11-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      }
+    ]
+  },
+  {
+    "id": "honda-12",
+    "name": "HONDA NSX (NA1) LB★WORKS Black",
+    "brand": "HONDA",
+    "event": "Alloy Shanghai Car Club",
+    "date": "2026-08-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": false,
+    "photos": [
+      {
         "src": "assets/images/honda-12-model.png",
         "role": "model",
         "label": "MINI GT model"
@@ -1993,10 +1974,10 @@
   },
   {
     "id": "honda-13",
-    "name": "HONDA NSX (NA1) LB★WORKS Black",
+    "name": "Honda Prelude Moonlit White Pearl",
     "brand": "HONDA",
-    "event": "Alloy Shanghai Car Club",
-    "date": "2026-08-01",
+    "event": "Indonesian Modification Expo",
+    "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -2012,15 +1993,17 @@
   },
   {
     "id": "honda-14",
-    "name": "Honda Prelude Moonlit White Pearl",
+    "name": "Honda S2000 Veilside Millenium",
     "brand": "HONDA",
     "event": "Indonesian Modification Expo",
     "date": "2026-10-01",
-    "collections": [],
+    "collections": [
+      "Fast & Furious Collection"
+    ],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": false,
+    "newTooling": true,
     "photos": [
       {
         "src": "assets/images/honda-14-model.png",
@@ -2031,12 +2014,12 @@
   },
   {
     "id": "honda-15",
-    "name": "Honda S2000 Veilside Millenium",
+    "name": "Honda Goldwing 1800",
     "brand": "HONDA",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [
-      "Fast & Furious Collection"
+      "Motorbike Collection"
     ],
     "seriesOnly": false,
     "cancelled": false,
@@ -2052,12 +2035,12 @@
   },
   {
     "id": "honda-16",
-    "name": "Honda Goldwing 1800",
+    "name": "Honda NSX Fortune Veilside \"Fast & Furious Tokyo Drift\"",
     "brand": "HONDA",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
     "collections": [
-      "Motorbike Collection"
+      "Fast & Furious Collection"
     ],
     "seriesOnly": false,
     "cancelled": false,
@@ -2073,27 +2056,6 @@
   },
   {
     "id": "honda-17",
-    "name": "Honda NSX Fortune Veilside \"Fast & Furious Tokyo Drift\"",
-    "brand": "HONDA",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [
-      "Fast & Furious Collection"
-    ],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/honda-17-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "honda-18",
     "name": "Honda S660 LB-WORKS ver.2",
     "brand": "HONDA",
     "event": "Chengdu Pop Up",
@@ -2105,7 +2067,7 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/honda-18-model.png",
+        "src": "assets/images/honda-17-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -2604,7 +2566,7 @@
   },
   {
     "id": "lamborghini-07",
-    "name": "Lamborghini Countach 25th Anniversary Blu Acapulco Metallizzato",
+    "name": "Lamborghini Countach 25th Anniversary Arancio Miura",
     "brand": "LAMBORGHINI",
     "event": "China Toy Expo",
     "date": "2026-10-01",
@@ -2623,10 +2585,10 @@
   },
   {
     "id": "lamborghini-08",
-    "name": "Lamborghini Countach 25th Anniversary Arancio Miura",
+    "name": "Lamborghini Countach 25th Anniversary Yellow",
     "brand": "LAMBORGHINI",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -2642,7 +2604,7 @@
   },
   {
     "id": "lamborghini-09",
-    "name": "Lamborghini Countach 25th Anniversary Yellow",
+    "name": "Lamborghini Countach 25th Anniversary Silver",
     "brand": "LAMBORGHINI",
     "event": "Chengdu Pop Up",
     "date": "2026-11-01",
@@ -2661,10 +2623,10 @@
   },
   {
     "id": "lamborghini-10",
-    "name": "Lamborghini Countach 25th Anniversary Silver",
+    "name": "Lamborghini Countach 25th Anniversary White (Without Rear Wing)",
     "brand": "LAMBORGHINI",
-    "event": "Chengdu Pop Up",
-    "date": "2026-11-01",
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -2680,25 +2642,6 @@
   },
   {
     "id": "lamborghini-11",
-    "name": "Lamborghini Countach 25th Anniversary White (Without Rear Wing)",
-    "brand": "LAMBORGHINI",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/lamborghini-11-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "lamborghini-12",
     "name": "Lamborghini LM002",
     "brand": "LAMBORGHINI",
     "event": "Malaysia Diecast Expo",
@@ -2712,33 +2655,14 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/lamborghini-12-model.png",
+        "src": "assets/images/lamborghini-11-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "lamborghini-13",
-    "name": "Lamborghini Revuelto Green",
-    "brand": "LAMBORGHINI",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/lamborghini-13-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "lamborghini-14",
+    "id": "lamborghini-12",
     "name": "Lamborghini SC63 \"Squadra Corse\" 2025",
     "brand": "LAMBORGHINI",
     "event": "Indonesian Modification Expo",
@@ -2752,19 +2676,19 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/lamborghini-14-model.png",
+        "src": "assets/images/lamborghini-12-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/lamborghini-14-detail.png",
+        "src": "assets/images/lamborghini-12-detail.png",
         "role": "additional",
         "label": "Additional photo"
       }
     ]
   },
   {
-    "id": "lamborghini-15",
+    "id": "lamborghini-13",
     "name": "Lamborghini LB-Silhouette WORKS MURCIELAGO GT EVO Candy Green",
     "brand": "LAMBORGHINI",
     "event": "Chengdu Pop Up",
@@ -2776,7 +2700,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/lamborghini-15-model.png",
+        "src": "assets/images/lamborghini-13-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -4392,26 +4316,31 @@
   },
   {
     "id": "nissan-18",
-    "name": "Nissan Silvia S15 LB-Super Silhouette",
+    "name": "Nissan GT-R (R35) KUHL MY24",
     "brand": "NISSAN",
-    "event": "Indonesian Modification Expo",
-    "date": "2026-10-01",
+    "event": "Malaysia Diecast Expo",
+    "date": "2026-05-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
     "potential": false,
-    "newTooling": false,
+    "newTooling": true,
     "photos": [
       {
         "src": "assets/images/nissan-18-model.png",
         "role": "model",
         "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/nissan-18-real-car.png",
+        "role": "realCar",
+        "label": "Real Photo"
       }
     ]
   },
   {
     "id": "nissan-19",
-    "name": "Nissan GT-R (R35) KUHL MY24",
+    "name": "Nissan Skyline GT-R (R34) C-West Bodykit 2002",
     "brand": "NISSAN",
     "event": "Malaysia Diecast Expo",
     "date": "2026-05-01",
@@ -4425,35 +4354,11 @@
         "src": "assets/images/nissan-19-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/nissan-19-real-car.png",
-        "role": "realCar",
-        "label": "Real Photo"
       }
     ]
   },
   {
     "id": "nissan-20",
-    "name": "Nissan Skyline GT-R (R34) C-West Bodykit 2002",
-    "brand": "NISSAN",
-    "event": "Malaysia Diecast Expo",
-    "date": "2026-05-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/nissan-20-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "nissan-21",
     "name": "Nissan Silvia (S14) 240SX \"The Fast and the Furious\"",
     "brand": "NISSAN",
     "event": "China Toy Expo",
@@ -4467,19 +4372,19 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/nissan-21-model.png",
+        "src": "assets/images/nissan-20-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/nissan-21-real-car.png",
+        "src": "assets/images/nissan-20-real-car.png",
         "role": "realCar",
         "label": "Real Photo"
       }
     ]
   },
   {
-    "id": "nissan-22",
+    "id": "nissan-21",
     "name": "Nissan Silvia (S15) C-West GT Bodykit \"Mona Lisa\"",
     "brand": "NISSAN",
     "event": "Malaysia Diecast Expo",
@@ -4493,15 +4398,39 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/nissan-22-model.png",
+        "src": "assets/images/nissan-21-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
     ]
   },
   {
-    "id": "nissan-23",
+    "id": "nissan-22",
     "name": "Nissan 180SX RPS13 VeilSide C-III",
+    "brand": "NISSAN",
+    "event": "Tokyo Auto Salon",
+    "date": "2026-01-01",
+    "collections": [],
+    "seriesOnly": false,
+    "cancelled": false,
+    "potential": false,
+    "newTooling": true,
+    "photos": [
+      {
+        "src": "assets/images/nissan-22-model.png",
+        "role": "model",
+        "label": "MINI GT model"
+      },
+      {
+        "src": "assets/images/nissan-22-real-car.png",
+        "role": "realCar",
+        "label": "Real Photo"
+      }
+    ]
+  },
+  {
+    "id": "nissan-23",
+    "name": "Nissan Skyline GT-R (R33) Veilside \"Combat C-I\"",
     "brand": "NISSAN",
     "event": "Tokyo Auto Salon",
     "date": "2026-01-01",
@@ -4525,10 +4454,10 @@
   },
   {
     "id": "nissan-24",
-    "name": "Nissan Skyline GT-R (R33) Veilside \"Combat C-I\"",
+    "name": "Pandem Rocket Bunny R32",
     "brand": "NISSAN",
-    "event": "Tokyo Auto Salon",
-    "date": "2026-01-01",
+    "event": "Sema",
+    "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -4539,17 +4468,12 @@
         "src": "assets/images/nissan-24-model.png",
         "role": "model",
         "label": "MINI GT model"
-      },
-      {
-        "src": "assets/images/nissan-24-real-car.png",
-        "role": "realCar",
-        "label": "Real Photo"
       }
     ]
   },
   {
     "id": "nissan-25",
-    "name": "Pandem Rocket Bunny R32",
+    "name": "Pandem Rocket Bunny R34",
     "brand": "NISSAN",
     "event": "Sema",
     "date": "2026-11-01",
@@ -4568,10 +4492,10 @@
   },
   {
     "id": "nissan-26",
-    "name": "Pandem Rocket Bunny R34",
+    "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Yukio Fausto)",
     "brand": "NISSAN",
-    "event": "Sema",
-    "date": "2026-11-01",
+    "event": "China Toy Expo",
+    "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -4587,25 +4511,6 @@
   },
   {
     "id": "nissan-27",
-    "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Yukio Fausto)",
-    "brand": "NISSAN",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": true,
-    "photos": [
-      {
-        "src": "assets/images/nissan-27-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "nissan-28",
     "name": "Nissan Silvia (S15) Kazama Auto Bodykit (Lucas Hanazono)",
     "brand": "NISSAN",
     "event": "China Toy Expo",
@@ -4617,7 +4522,7 @@
     "newTooling": false,
     "photos": [
       {
-        "src": "assets/images/nissan-28-model.png",
+        "src": "assets/images/nissan-27-model.png",
         "role": "model",
         "label": "MINI GT model"
       }
@@ -5220,9 +5125,9 @@
   },
   {
     "id": "toyota-15",
-    "name": "Toyota Alphard 40 KUHL Candy Green",
+    "name": "Toyota Vellfire 40 KUHL Blue",
     "brand": "TOYOTA",
-    "event": "Indonesia Modification Expo",
+    "event": "China Toy Expo",
     "date": "2026-10-01",
     "collections": [],
     "seriesOnly": false,
@@ -5239,7 +5144,7 @@
   },
   {
     "id": "toyota-16",
-    "name": "Toyota Vellfire 40 KUHL Blue",
+    "name": "Toyota Alphard 40 KUHL Green",
     "brand": "TOYOTA",
     "event": "China Toy Expo",
     "date": "2026-10-01",
@@ -5258,7 +5163,7 @@
   },
   {
     "id": "toyota-17",
-    "name": "Toyota Alphard 40 KUHL Green",
+    "name": "Toyota Alphard 40 KUHL Orange",
     "brand": "TOYOTA",
     "event": "China Toy Expo",
     "date": "2026-10-01",
@@ -5277,10 +5182,10 @@
   },
   {
     "id": "toyota-18",
-    "name": "Toyota Alphard 40 KUHL Orange",
+    "name": "Toyota Vellfire 40 KUHL Orange Candy",
     "brand": "TOYOTA",
-    "event": "China Toy Expo",
-    "date": "2026-10-01",
+    "event": "Chengdu Pop Up",
+    "date": "2026-11-01",
     "collections": [],
     "seriesOnly": false,
     "cancelled": false,
@@ -5296,25 +5201,6 @@
   },
   {
     "id": "toyota-19",
-    "name": "Toyota Vellfire 40 KUHL Orange Candy",
-    "brand": "TOYOTA",
-    "event": "Chengdu Pop Up",
-    "date": "2026-11-01",
-    "collections": [],
-    "seriesOnly": false,
-    "cancelled": false,
-    "potential": false,
-    "newTooling": false,
-    "photos": [
-      {
-        "src": "assets/images/toyota-19-model.png",
-        "role": "model",
-        "label": "MINI GT model"
-      }
-    ]
-  },
-  {
-    "id": "toyota-20",
     "name": "Toyota Supra (JZA80) Slap Jack",
     "brand": "TOYOTA",
     "event": "Chengdu Pop Up",
@@ -5328,12 +5214,12 @@
     "newTooling": true,
     "photos": [
       {
-        "src": "assets/images/toyota-20-model.png",
+        "src": "assets/images/toyota-19-model.png",
         "role": "model",
         "label": "MINI GT model"
       },
       {
-        "src": "assets/images/toyota-20-real-car.png",
+        "src": "assets/images/toyota-19-real-car.png",
         "role": "realCar",
         "label": "Real Photo"
       }
